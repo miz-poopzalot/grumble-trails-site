@@ -1,3 +1,3 @@
-# The Grumble Trail website
+# Grumble Trails website
 
-Public site for The Grumble Trail (解忧小队), a stress-free puzzle adventure for Android.
+Public site for Grumble Trails (解忧小队), a stress-free puzzle adventure for Android.
