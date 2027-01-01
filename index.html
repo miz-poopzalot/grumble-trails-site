@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.png">
+<title>The Grumble Trail 解忧小队: a stress-free puzzle adventure</title>
+<meta name="description" content="Sort pigs and dogs, then cheer up the Grumbles. A calm puzzle adventure for Android with no timers and no lives. Plays offline, in English and Chinese.">
+<style>
+  *{box-sizing:border-box}
+  body{font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans SC",sans-serif;margin:0;color:#3a2540;background:#fff6ea}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 20px}
+  h1{font-size:40px;line-height:1.1;margin:0}
+  h2{font-size:24px;margin:40px 0 8px}
+  a{color:#8a3f6b}
+  ul{padding-left:20px}
+  li{margin:6px 0}
+  footer{margin-top:40px;font-size:14px;color:#6f5a74}
+  .zh{font-size:24px;margin:6px 0 0;color:#8a3f6b;font-weight:600}
+  p.lead{font-size:19px;color:#5b4560;margin:20px 0}
+  .status{display:inline-block;background:#ffe0a8;border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+  header{display:flex;align-items:center;gap:20px}
+  header img{width:88px;height:88px;flex:none}
+  .gallery{display:flex;gap:16px;overflow-x:auto;padding:8px 20px 20px;margin:0 -20px;scroll-snap-type:x mandatory}
+  .gallery img{width:240px;height:auto;aspect-ratio:9/16;border-radius:18px;flex:none;scroll-snap-align:start;box-shadow:0 6px 20px rgba(58,37,64,.18)}
+  .gang{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 8px}
+  .gang figure{margin:0;border-radius:18px;padding:12px 8px 8px;text-align:center}
+  .gang svg{width:100%;max-width:96px;height:auto;display:block;margin:0 auto}
+  .gang figcaption{font-size:14px;font-weight:600;margin-top:4px}
+  .gang figcaption span{font-weight:400;white-space:nowrap}
+  .box{background:#fffdf8;border:1px solid #ecdcc8;border-radius:18px;padding:22px 24px;margin:32px 0 8px}
+  .box h2{margin:0 0 6px}
+  .box p{margin:8px 0 0}
+  @media (max-width:520px){h1{font-size:34px}.gang{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="img/icon-192.png" alt="" width="88" height="88">
+  <div><h1>The Grumble Trail</h1>
+  <p class="zh" lang="zh-Hans">解忧小队</p></div>
+</header>
+<p class="lead">The village calls them bad company. They wear it as a badge of honour. Join a gang of pigs and dogs as they walk from village to village, cheering up the Grumbles: grey clouds made of Monday alarms, traffic jams and full inboxes.</p>
+<p><span class="status">In development for Android</span></p>
+
+<div class="gallery" tabindex="0" role="region" aria-label="Screenshots">
+  <img src="img/screenshot-1.jpg" alt="Home screen with four of the pals, and buttons for Adventure and Puzzles" width="540" height="960">
+  <img src="img/screenshot-2.jpg" alt="A sorting puzzle with pigs and dogs on benches, and Undo, Hint and Bench buttons" width="540" height="960">
+  <img src="img/screenshot-3.jpg" alt="Cheering up a Grumble called Monday Alarm by matching tiles" width="540" height="960" loading="lazy">
+  <img src="img/screenshot-4.jpg" alt="The trail map through the Night Market" width="540" height="960" loading="lazy">
+  <img src="img/screenshot-5.jpg" alt="The pals, with their levels and skills" width="540" height="960" loading="lazy">
+</div>
+
+<h2>Meet the gang</h2>
+<div class="gang">
+  <figure style="background:#ffd9e0"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M22 34Q12 12 20 11Q36 12 42 24zM78 34Q88 12 80 11Q64 12 58 24z" fill="#ffb0c0" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 28q-5 -10 -2 -11q8 2 11 7zM75 28q5 -10 2 -11q-8 2 -11 7z" fill="#f27f9a"/><path d="M50 20C77 20 90 37 90 56S74 90 50 90S10 75 10 56S23 20 50 20z" fill="#ffb0c0" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="64" rx="16" ry="11.5" fill="#ffd3db" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><ellipse cx="55.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><path d="M42 78q8 9 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M31 24q-1 -15 19 -19q20 4 19 19q-19 7 -38 0z" fill="#fffdf6" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 5q-3 5 1 8M41 10q1 5 5 7M60 10q-2 5 -6 7" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2"/></svg><figcaption>Bao <span lang="zh-Hans">包包</span></figcaption></figure>
+  <figure style="background:#ecd0b0"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M50 20C74 20 88 36 88 56S73 90 50 90S12 76 12 56S26 20 50 20z" fill="#b0743f" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M27 24Q8 22 6 46Q6 64 17 62Q27 56 30 34zM73 24Q92 22 94 46Q94 64 83 62Q73 56 70 34z" fill="#7a4a28" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="69" rx="19" ry="14" fill="#f6dfc0" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/><path d="M42 73q8 15 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M46 78q4 7 8 0z" fill="#ff8fa0"/><path d="M42 61q8 -5 16 0q-2 8 -8 8t-8 -8z" fill="#3a2540"/><path d="M50 69v3M41 73q5 5 9 0q4 5 9 0" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/></svg><figcaption>Kopi <span lang="zh-Hans">咖啡</span></figcaption></figure>
+  <figure style="background:#e2d5fa"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M22 34Q12 12 20 11Q36 12 42 24zM78 34Q88 12 80 11Q64 12 58 24z" fill="#c3a6ef" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 28q-5 -10 -2 -11q8 2 11 7zM75 28q5 -10 2 -11q-8 2 -11 7z" fill="#9673d1"/><path d="M50 20C77 20 90 37 90 56S74 90 50 90S10 75 10 56S23 20 50 20z" fill="#c3a6ef" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="64" rx="16" ry="11.5" fill="#dfcdfb" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><ellipse cx="55.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><path d="M42 78q8 9 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M50 21Q49 10 52 5" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M51 9q-20 2 -21 -11q17 -3 21 11zM52 8q16 1 18 -11q-15 -2 -18 11z" fill="#63bf73" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg><figcaption>Taro <span lang="zh-Hans">芋头</span></figcaption></figure>
+  <figure style="background:#ffdcae"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M17 46L14 6Q34 10 44 26zM83 46L86 6Q66 10 56 26z" fill="#f9a03c" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M22 32L20 15Q29 18 34 25zM78 32L80 15Q71 18 66 25z" fill="#ffc9b0"/><path d="M50 20C75 20 89 38 89 57S74 90 50 90S11 76 11 57S25 20 50 20z" fill="#f9a03c" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 21q7 12 7 24q20 2 22 20q-4 23 -29 23.500t-29 -23.500q2 -18 22 -20q0 -12 7 -24z" fill="#fff3df"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><path d="M42 73q8 15 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M46 78q4 7 8 0z" fill="#ff8fa0"/><path d="M42 61q8 -5 16 0q-2 8 -8 8t-8 -8z" fill="#3a2540"/><path d="M50 69v3M41 73q5 5 9 0q4 5 9 0" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/></svg><figcaption>Toast <span lang="zh-Hans">吐司</span></figcaption></figure>
+  <figure style="background:#c4c0d8"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M22 34Q12 12 20 11Q36 12 42 24zM78 34Q88 12 80 11Q64 12 58 24z" fill="#5d5875" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 28q-5 -10 -2 -11q8 2 11 7zM75 28q5 -10 2 -11q-8 2 -11 7z" fill="#3f3b55"/><path d="M50 20C77 20 90 37 90 56S74 90 50 90S10 75 10 56S23 20 50 20z" fill="#5d5875" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M44 21q6 -1 12 0q-2 14 3 26h-18q5 -12 3 -26z" fill="#fff" opacity=".95"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="64" rx="16" ry="11.5" fill="#a9a3c4" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><ellipse cx="55.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><path d="M42 78q8 9 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M58 23q6 -18 21 -17q3 14 -14 20q-5 2 -7 -3z" fill="#e8442f" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M77 8q2 -6 7 -7" fill="none" stroke="#3f9d57" stroke-width="4.500" stroke-linecap="round"/></svg><figcaption>Pepper <span lang="zh-Hans">胡椒</span></figcaption></figure>
+  <figure style="background:#cfe6f7"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M50 14q9 -7 17 1q11 -2 14 8q11 3 9 14q8 8 1 17q4 11 -6 16q-2 11 -13 11q-6 9 -15 6q-7 6 -14 0q-9 3 -15 -6q-11 0 -13 -11q-10 -5 -6 -16q-7 -9 1 -17q-2 -11 9 -14q3 -10 14 -8q8 -8 17 -1z" fill="#fffaf0" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M17 36q-9 6 -6 19q6 8 12 1M83 36q9 6 6 19q-6 8 -12 1" fill="#e3d8c8" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="69" rx="19" ry="14" fill="#fff" /><path d="M42 73q8 15 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M46 78q4 7 8 0z" fill="#ff8fa0"/><path d="M42 61q8 -5 16 0q-2 8 -8 8t-8 -8z" fill="#3a2540"/><path d="M50 69v3M41 73q5 5 9 0q4 5 9 0" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/><path d="M50 17l-17 -9q-3 9 1 17zM50 17l17 -9q3 9 -1 17z" fill="#4c9fe0" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="17" r="5" fill="#8bc6f5" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg><figcaption>Tofu <span lang="zh-Hans">豆腐</span></figcaption></figure>
+  <figure style="background:#bfe6cd"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M20 40Q10 14 24 14Q38 20 42 28zM80 40Q90 14 76 14Q62 20 58 28z" fill="#667c8a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 20C75 20 88 36 88 55Q88 70 78 80Q70 94 50 94T22 80Q12 70 12 55C12 36 25 20 50 20z" fill="#93a7b3" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 54q22 0 26 16q-3 22 -26 23q-23 -1 -26 -23q4 -16 26 -16z" fill="#dfe8ec"/><path d="M22 42q8 -8 17 -2M78 42q-8 -8 -17 -2" stroke="#dfe8ec" stroke-width="7" stroke-linecap="round" fill="none"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><path d="M42 73q8 15 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M46 78q4 7 8 0z" fill="#ff8fa0"/><path d="M42 61q8 -5 16 0q-2 8 -8 8t-8 -8z" fill="#3a2540"/><path d="M50 69v3M41 73q5 5 9 0q4 5 9 0" fill="none" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.8"/><path d="M23 31q2 -25 27 -25t27 25q-27 -9 -54 0z" fill="#3fa96f" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M21 32q29 -11 58 0" fill="none" stroke="#2c8455" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="5" r="6" fill="#d9f4df" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg><figcaption>Kaya <span lang="zh-Hans">咖椰</span></figcaption></figure>
+  <figure style="background:#fff0ad"><svg class="pal " viewBox="0 -8 100 104" aria-hidden="true"><path d="M22 34Q12 12 20 11Q36 12 42 24zM78 34Q88 12 80 11Q64 12 58 24z" fill="#ffd34f" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 28q-5 -10 -2 -11q8 2 11 7zM75 28q5 -10 2 -11q-8 2 -11 7z" fill="#e5a91c"/><path d="M50 20C77 20 90 37 90 56S74 90 50 90S10 75 10 56S23 20 50 20z" fill="#ffd34f" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><ellipse cx="75" cy="62" rx="6" ry="4" fill="#ff6f86" opacity=".38"/><path d="M24 52q6 -8 12 0M64 52q6 -8 12 0" fill="none" stroke="#3a2540" stroke-width="3.4" stroke-linecap="round"/><ellipse cx="50" cy="64" rx="16" ry="11.5" fill="#ffe99d" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="44.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><ellipse cx="55.5" cy="64" rx="2.6" ry="4" fill="#3a2540"/><path d="M42 78q8 9 16 0z" fill="#d8405a" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/><path d="M62 21l-6 -12l12 4l7 -9l1 12l11 2l-11 5z" fill="#fff" stroke="#3a2540" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="70" cy="17" r="4" fill="#ff9a3c"/></svg><figcaption>Mango <span lang="zh-Hans">芒果</span></figcaption></figure>
+</div>
+
+<h2>How it plays</h2>
+<ul>
+  <li><b>Puzzle mode:</b> sort the pigs and dogs so every bench holds one kind</li>
+  <li><b>Adventure mode:</b> take turns cheering up each Grumble, and level up your pals along the way</li>
+  <li><b>New levels:</b> more levels and new villages are planned after launch</li>
+</ul>
+
+<h2>Calm by design</h2>
+<ul>
+  <li>No timers and no lives to run out</li>
+  <li>Free undo and hints, whenever you want them</li>
+  <li>If the gang runs low on calm, they take a nap and carry on</li>
+  <li>Plays offline, with one thumb</li>
+  <li>In English and Simplified Chinese</li>
+</ul>
+
+<section class="box">
+  <h2>What it costs</h2>
+  <p>The first version is free, with no ads and nothing to buy.</p>
+  <p>Later, we plan to add light ads between levels, a one-time purchase that removes them, and a few optional extras. You will always be able to finish every level without paying. We'll update this page and the privacy policy before that version comes out.</p>
+</section>
+
+<section class="box" lang="zh-Hans">
+  <h2>解忧小队</h2>
+  <p>村里人说它们是“猪朋狗友”，它们却引以为荣。跟着一群小猪和小狗走过一个个村庄，逗笑由闹钟、堵车和收件箱变成的小乌云。没有倒计时，没有体力限制，随时可以撤销和提示，离线也能玩。</p>
+  <p>首个版本免费，没有广告，也没有内购。以后的版本计划加入少量广告、一次性去广告购买和一些可选内容。</p>
+</section>
+
+<h2>Your data</h2>
+<p>No account and no sign-up. Your progress is saved on your phone, and the game sends nothing to us.</p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="https://miz-poopzalot.github.io/">More from the developer</a></p>
+
+<footer>The Grumble Trail is made for players aged 13 and up. Questions: <a href="https://github.com/miz-poopzalot/grumble-trails-site/issues">open an issue</a>.</footer>
+</div>
+</body>
+</html>
